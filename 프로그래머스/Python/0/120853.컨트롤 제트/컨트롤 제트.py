@@ -1,4 +1,3 @@
-#"Z"가 나오면 바로 전에 더했던 숫자를 뺀다
 def solution(s):
     li_s = list(s.split(" "))
     answer = 0
